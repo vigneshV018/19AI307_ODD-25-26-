@@ -17,8 +17,8 @@ To demonstrate accessing an inner class from an outer class in Java.
 ## PROGRAM:
  ```
 Program to implement a InnerClass using Java
-Developed by: Gowtham S
-RegisterNumber: 212224100018
+Developed by: VIGNESH V
+RegisterNumber: 212224230303
 ```
 
 
